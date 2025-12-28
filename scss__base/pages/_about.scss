@@ -1,0 +1,110 @@
+@use '../abstract/' as *;
+
+.about {
+    padding: 4rem 0;
+    background: $blue;
+    color: $light;
+    @include mediaQuery($laptop) {
+        padding: 8rem 0;
+    }
+    &__wrapper {
+        display: grid;
+        @include mediaQuery($laptop) {
+            grid-template-columns: 2fr 1fr;
+            gap: 10rem;
+        }
+    }
+    img {
+        margin-bottom: 2rem;
+        @include mediaQuery($laptop) {
+            order: 2;
+        }
+    }
+    .content {
+        p {
+            margin-bottom: 1.2rem;
+        }
+
+        ol {
+            list-style-position: inside;
+            li:not(:last-child) {
+                margin-bottom: 1.5rem;
+            }
+        }
+    }
+
+    &__offering {
+        margin-top: 2rem;
+          @include mediaQuery($laptop) {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 8rem;
+          }
+        img {
+            margin-bottom: 2rem;
+            @include imageCover(100%, 34rem)
+        }
+    }
+}
+
+.vision {
+    padding: 4rem 0;
+    background: $gray;
+    @include mediaQuery($laptop) {
+        padding: 8rem 0;
+    }
+    &__wrapper {
+        display: grid;
+        gap: 4rem;
+        @include mediaQuery($laptop) {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+
+    &__images {
+        display: grid;
+        gap: 1.5rem;
+         @include mediaQuery($tablet) {
+            grid-template-columns: 1fr 1fr;
+         }
+        img {
+            @include imageCover(100%, 32rem);
+              @include mediaQuery($tablet) {
+                &:nth-child(even) {
+                    transform: translateY(2rem);
+                }
+              }
+        }
+    }
+    &__content {
+         @include mediaQuery($tablet) {
+            h4 {
+                font-style: italic;
+            text-align: center;
+            @include minWidth(54rem);
+            }
+            span {
+                display: block;
+                text-align: center;
+            }
+        }  
+
+        p {
+            margin-bottom: 1.2rem;
+        }
+
+        h4 {
+            margin-bottom: 1rem;
+             @include mediaQuery($tablet) {
+                font-size: 3.5rem;
+                line-height: 1.2;
+                margin-top: 3rem;
+             }
+        }
+
+        span {
+            font-weight: bold;
+            font-size: 1.4rem;
+        }
+    }
+}

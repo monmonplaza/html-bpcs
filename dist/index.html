@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.min.css" />
+
+    <link
+      rel="preload"
+      href="./fonts/HelveticaNeueBold.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="./fonts/HelveticaNeueMedium.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="./fonts/HelveticaNeueRoman.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <style>
+      @font-face {
+        font-family: "helvetica-regular";
+        src: url("./fonts/HelveticaNeueRoman.woff2");
+        font-weight: 400;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "helvetica-medium";
+        src: url("./fonts/HelveticaNeueMedium.woff2");
+        font-weight: 500;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "helvetica-bold";
+        src: url("./fonts/HelveticaNeueBold.woff2");
+        font-weight: 600;
+        font-display: swap;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header__top">
+      <div class="container">
+        <ul>
+          <li>
+            <a href="">
+              <img src="https://placehold.co/20x20" alt="" />
+              <span>(046) 778 7228</span>
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <img src="https://placehold.co/20x20" alt="" />
+              <span>2003.bpcs@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <img src="https://placehold.co/20x20" alt="" />
+              <span>buhaynapagasachristianschool</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <header class="header">
+      <div class="container">
+        <div class="main__header">
+          <a href="#" aria-label="logo"
+            ><img src="https://placehold.co/150x60" alt=""
+          /></a>
+          <nav class="header__nav">
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Admissions</a></li>
+            </ul>
+          </nav>
+
+          <div class="toggle__menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="hbanner">
+      <div class="hbanner__nav">
+        <button class="btn__nav" id="btnPrevBanner">
+          <img src="https://placehold.co/40x40" alt="" />
+        </button>
+        <button class="btn__nav" id="btnNextBanner">
+          <img src="https://placehold.co/40x40" alt="" />
+        </button>
+      </div>
+
+      <div class="banner__wrapper">
+        <div class="hbanner__item">
+          <picture>
+            <source
+              srcset="https://placehold.co/1200x800"
+              media="(min-width: 560px)"
+            />
+            <img src="https://placehold.co/400x300" alt="" />
+          </picture>
+          <div class="hbanner__item__content">
+            <h2>Big Dreams, Big Hearts</h2>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste
+              qui, omnis deserunt at tempora, cumque vero rem labore, aperiam
+              veritatis asperiores! Similique officiis odit voluptatibus
+              voluptate nihil fuga doloribus praesentium?
+            </p>
+          </div>
+        </div>
+
+        <div class="hbanner__item">
+          <picture>
+            <source
+              srcset="https://placehold.co/1200x800"
+              media="(min-width: 560px)"
+            />
+            <img src="https://placehold.co/400x300" alt="" />
+          </picture>
+          <div class="hbanner__item__content">
+            <h2>Big Dreams, Big Hearts</h2>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste
+              qui, omnis deserunt at tempora, cumque vero rem labore, aperiam
+              veritatis asperiores! Similique officiis odit voluptatibus
+              voluptate nihil fuga doloribus praesentium?
+            </p>
+          </div>
+        </div>
+
+        <div class="hbanner__item">
+          <picture>
+            <source
+              srcset="https://placehold.co/1200x800"
+              media="(min-width: 560px)"
+            />
+            <img src="https://placehold.co/400x300" alt="" />
+          </picture>
+          <div class="hbanner__item__content">
+            <h2>Big Dreams, Big Hearts</h2>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste
+              qui, omnis deserunt at tempora, cumque vero rem labore, aperiam
+              veritatis asperiores! Similique officiis odit voluptatibus
+              voluptate nihil fuga doloribus praesentium?
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="offerings">
+      <div class="container">
+        <div class="offerings__nav">
+          <button>
+            <img src="https://placehold.co/75x75" alt="" />
+            <span>Play School</span>
+          </button>
+
+          <button>
+            <img src="https://placehold.co/75x75" alt="" />
+            <span>Kindergarten</span>
+          </button>
+
+          <button>
+            <img src="https://placehold.co/75x75" alt="" />
+            <span>Elementary</span>
+          </button>
+        </div>
+
+        <div class="offerings__item">
+          <div class="inner">
+            <img src="https://placehold.co/150x150" alt="" />
+            <h3>Learning with Faith, Growing with Hope.</h3>
+            <p>
+              Buhay na Pag-asa Christian School is a Christ-centered learning
+              community offering Play School, Kindergarten, and Elementary
+              programs. With faith as our foundation, we nurture every child’s
+              potential through quality education, biblical values, and a loving
+              environment—helping them grow in wisdom, character, and faith.
+            </p>
+          </div>
+          <img src="https://placehold.co/800x460" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section class="bulletin">
+      <div class="container">
+        <h2>School Bulletin</h2>
+
+        <div class="bulletin__nav">
+          <button class="btn__nav" id="btnPrev">
+            <img src="https://placehold.co/40x40" alt="" />
+          </button>
+          <button class="btn__nav" id="btnNext">
+            <img src="https://placehold.co/40x40" alt="" />
+          </button>
+        </div>
+
+        <div class="bulletin__slider">
+          <div class="bulletin__slideritem">
+            <div class="bulletin__slideritem__image">
+              <img src="https://placehold.co/300x260" alt="" />
+            </div>
+            <div class="bulletin__slideritem__content">
+              <small>School Year 2025 - 2026</small>
+              <h3>Enrollment is NOw Open!</h3>
+              <p>
+                Enrollment is now open! Give your child the gift of quality
+                education rooted in faith and values. Secure a spot today at
+                Buhay na Pag-asa Christian School!
+              </p>
+
+              <a href="#" class="btn"> Read More</a>
+            </div>
+          </div>
+
+          <div class="bulletin__slideritem">
+            <div class="bulletin__slideritem__image">
+              <img src="https://placehold.co/300x260" alt="" />
+            </div>
+            <div class="bulletin__slideritem__content">
+              <small>School Year 2025 - 2026</small>
+              <h3>Enrollment is NOw Open!</h3>
+              <p>
+                Enrollment is now open! Give your child the gift of quality
+                education rooted in faith and values. Secure a spot today at
+                Buhay na Pag-asa Christian School!
+              </p>
+            </div>
+          </div>
+
+          <div class="bulletin__slideritem">
+            <div class="bulletin__slideritem__image">
+              <img src="https://placehold.co/300x260" alt="" />
+            </div>
+            <div class="bulletin__slideritem__content">
+              <small>School Year 2025 - 2026</small>
+              <h3>Enrollment is NOw Open!</h3>
+              <p>
+                Enrollment is now open! Give your child the gift of quality
+                education rooted in faith and values. Secure a spot today at
+                Buhay na Pag-asa Christian School!
+              </p>
+            </div>
+          </div>
+
+          <div class="bulletin__slideritem">
+            <div class="bulletin__slideritem__image">
+              <img src="https://placehold.co/300x260" alt="" />
+            </div>
+            <div class="bulletin__slideritem__content">
+              <small>School Year 2025 - 2026</small>
+              <h3>Enrollment is NOw Open!</h3>
+              <p>
+                Enrollment is now open! Give your child the gift of quality
+                education rooted in faith and values. Secure a spot today at
+                Buhay na Pag-asa Christian School!
+              </p>
+            </div>
+          </div>
+
+          <div class="bulletin__slideritem">
+            <div class="bulletin__slideritem__image">
+              <img src="https://placehold.co/300x260" alt="" />
+            </div>
+            <div class="bulletin__slideritem__content">
+              <small>School Year 2025 - 2026</small>
+              <h3>Enrollment is NOw Open!</h3>
+              <p>
+                Enrollment is now open! Give your child the gift of quality
+                education rooted in faith and values. Secure a spot today at
+                Buhay na Pag-asa Christian School!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hadmission">
+      <div class="container">
+        <header class="hadmission__header">
+          <span>Buhay na Pag-asa Christian School</span>
+          <h2>School Admission</h2>
+          <p>
+            We warmly welcome students to join our Christ-centered learning
+            community! Our admission process is designed to be simple,
+            transparent, and family-friendly, ensuring that every child begins
+            their educational journey with ease and joy.
+          </p>
+        </header>
+
+        <div class="hadmission__wrapper">
+          <img src="https://placehold.co/500x450" alt="" />
+          <div class="admission__content">
+            <h3>Admission Process</h3>
+            <ul>
+              <li>
+                Inquiry & Application – Visit our school or contact us to
+                receive the admission form and requirements.
+              </li>
+
+              <li>
+                Submission of Documents – Provide the necessary documents such
+                as birth certificate, report card (for transferees), and recent
+                photos.
+              </li>
+
+              <li>
+                Assessment/Interview – Children may undergo a readiness
+                assessment or short interview to help us understand their needs.
+              </li>
+
+              <li>
+                Enrollment Confirmation – Once accepted, secure your child’s
+                slot by completing the enrollment and payment process.
+              </li>
+
+              <li>
+                Welcome to the Family! – Get ready for orientation and the start
+                of an exciting school year rooted in faith and learning.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="note">
+          <p>
+            Buhay na Pag-asa Christian School is fully recognized by the
+            Department of Education with Government Recognition No. K 087, s.
+            2003 and Recognition (R-IV-A) No. E-422, s. 2015
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__wrapper">
+          <div class="footer__info">
+            <img src="https://placehold.co/350x90" alt="" />
+            <p>
+              Buhay na Pag-asa Christian School, Inc. (BPCS) supports DepEd's
+              commitment in ensuring learning continuity and protecting the
+              safety, and well-being of learners, teachers, and all other
+              stakeholders.
+            </p>
+            <p>
+              We are private school located in Tanauan Bible Church Compound,
+              259 Lauan Street, Brgy.3, Tanauan City , Batangas.
+            </p>
+          </div>
+
+          <div class="footer__info">
+            <h4>Academic Offers</h4>
+            <ul>
+              <li><a href="#">Play School</a></li>
+              <li><a href="#">Kindergarten</a></li>
+              <li><a href="#">Elementary</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__info">
+            <h4>Quicklinks</h4>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__info">
+            <a href="#" class="btn">Contact</a>
+            <a href="#" class="btn">Contact Admission</a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <small>&copy; Buhay na Pagasa Christian School - 2025</small>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/min/tiny-slider.js"></script>
+
+    <script>
+      var slider = tns({
+        container: ".bulletin__slider",
+        items: 1,
+        controlsContainer: ".bulletin__nav",
+        prevButton: "#btnPrev",
+        nextButton: "#btnNext",
+        responsive: {
+          640: {
+            edgePadding: 20,
+            gutter: 20,
+            items: 2,
+          },
+          700: {
+            gutter: 30,
+          },
+          900: {
+            items: 3,
+          },
+        },
+      });
+
+      var slider = tns({
+        container: ".banner__wrapper",
+        items: 1,
+        controlsContainer: ".hbanner__nav",
+        prevButton: "#btnPrevBanner",
+        nextButton: "#btnNextBanner",
+      });
+    </script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>

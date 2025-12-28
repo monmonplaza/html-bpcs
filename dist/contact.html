@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.min.css" />
+
+    <link
+      rel="preload"
+      href="./fonts/HelveticaNeueBold.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="./fonts/HelveticaNeueMedium.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="./fonts/HelveticaNeueRoman.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <style>
+      @font-face {
+        font-family: "helvetica-regular";
+        src: url("./fonts/HelveticaNeueRoman.woff2");
+        font-weight: 400;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "helvetica-medium";
+        src: url("./fonts/HelveticaNeueMedium.woff2");
+        font-weight: 500;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "helvetica-bold";
+        src: url("./fonts/HelveticaNeueBold.woff2");
+        font-weight: 600;
+        font-display: swap;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header__top">
+      <div class="container">
+        <ul>
+          <li>
+            <a href="">
+              <img src="https://placehold.co/20x20" alt="" />
+              <span>(046) 778 7228</span>
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <img src="https://placehold.co/20x20" alt="" />
+              <span>2003.bpcs@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <img src="https://placehold.co/20x20" alt="" />
+              <span>buhaynapagasachristianschool</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <header class="header">
+      <div class="container">
+        <div class="main__header">
+          <a href="#" aria-label="logo"
+            ><img src="https://placehold.co/150x60" alt=""
+          /></a>
+          <nav class="header__nav">
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Admissions</a></li>
+            </ul>
+          </nav>
+
+          <div class="toggle__menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="banner">
+      <div class="container">
+        <div class="banner__content">
+          <span>Connect</span>
+          <h1>Get in Touch</h1>
+          <p>
+            We’re here to help! Whether you have questions about admissions,
+            programs, or school activities, our team at Buhay na Pag-asa
+            Christian School is ready to assist you. Connect with us through
+            phone, email, or by visiting our campus, and we’ll gladly provide
+            the information you need. Your child’s journey to faith-filled
+            learning starts with a simple message—reach out today!
+          </p>
+        </div>
+        <picture>
+          <source
+            srcset="https://placehold.co/1200x500"
+            media="(min-width(700px))"
+          />
+          <img src="https://placehold.co/400x300" alt="" />
+        </picture>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="container">
+        <div class="contact__wrapper">
+          <div class="contact__content">
+            <div class="contact__info">
+              <span><img src="https://placehold.co/20x20" alt="" /></span>
+
+              <div class="inner">
+                <h5>Location</h5>
+                <p>
+                  259 Lauan Street. Poblacion, Barangay 3, Tanauan, Philippines,
+                  4232
+                </p>
+              </div>
+            </div>
+
+            <div class="contact__info">
+              <span><img src="https://placehold.co/20x20" alt="" /></span>
+
+              <div class="inner">
+                <h5>Phone / Mobile</h5>
+                <p>(043) 778 7223</p>
+              </div>
+            </div>
+
+            <div class="contact__info">
+              <span><img src="https://placehold.co/20x20" alt="" /></span>
+
+              <div class="inner">
+                <h5>Email</h5>
+                <p>2003.bpcs@gmail.com</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact__form">
+            <p>
+              For general inquiries, admissions concerns, or other official
+              matters, please complete the contact form below with the required
+              information.
+            </p>
+            <form action="">
+              <div class="input__wrap">
+                <label for="">Name</label>
+                <input type="text" />
+              </div>
+
+              <div class="input__wrap">
+                <label for="">Email</label>
+                <input type="text" />
+              </div>
+
+              <div class="input__wrap">
+                <label for="">Phone</label>
+                <input type="text" />
+              </div>
+
+              <div class="input__wrap">
+                <label for="">Subject</label>
+                <input type="text" />
+              </div>
+
+              <div class="input__wrap">
+                <label for="">Message</label>
+                <textarea name="" id=""></textarea>
+              </div>
+
+              <div class="input__wrap">
+                <input type="submit" value="Send" />
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61912.72951006675!2d121.0937673290085!3d14.103980799185322!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bd6f0036350af5%3A0xef838e1df604714a!2sPoblacion%20Barangay%203%20Sampalucan%20tanauan%20City%20Batangas!5e0!3m2!1sen!2sph!4v1766923319043!5m2!1sen!2sph"
+        width="100%"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__wrapper">
+          <div class="footer__info">
+            <img src="https://placehold.co/350x90" alt="" />
+            <p>
+              Buhay na Pag-asa Christian School, Inc. (BPCS) supports DepEd's
+              commitment in ensuring learning continuity and protecting the
+              safety, and well-being of learners, teachers, and all other
+              stakeholders.
+            </p>
+            <p>
+              We are private school located in Tanauan Bible Church Compound,
+              259 Lauan Street, Brgy.3, Tanauan City , Batangas.
+            </p>
+          </div>
+
+          <div class="footer__info">
+            <h4>Academic Offers</h4>
+            <ul>
+              <li><a href="#">Play School</a></li>
+              <li><a href="#">Kindergarten</a></li>
+              <li><a href="#">Elementary</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__info">
+            <h4>Quicklinks</h4>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__info">
+            <a href="#" class="btn">Contact</a>
+            <a href="#" class="btn">Contact Admission</a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <small>&copy; Buhay na Pagasa Christian School - 2025</small>
+      </div>
+    </footer>
+    <script src="./js/script.js"></script>
+  </body>
+</html>

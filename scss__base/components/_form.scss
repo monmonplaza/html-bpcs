@@ -1,0 +1,60 @@
+@use '../abstract/' as *;
+.input__wrap {
+    margin-bottom: 1rem;
+    label {
+        display: block;
+        font-size: 1.2rem;
+      color: $light;
+    }
+    input, textarea {
+        width: 100%;
+        padding: .8rem 1.6rem;
+        border: 1px solid rgba($dark,.2);
+        border-radius: 5px;
+        outline: none;
+        &:focus {
+            border-color: $accent;
+        }
+    }
+
+    input[type="submit"] {
+        background: $accent;
+        color: $light;
+        padding: .8rem 1.6rem;
+        cursor: pointer;
+        transition: .5s ease;
+        &:hover {
+            background-color: hsl(from $accent h s 20%);
+        }
+    }
+
+    textarea {
+        min-height: 16rem;
+        font-family: inherit;
+    }
+
+    &.checkbox {
+        label {
+            display: grid;
+            grid-template-columns: 2rem 1fr;
+        align-items: center;
+        gap: 1rem;
+        
+        }
+        input {
+            flex: 0 0 2rem;
+            accent-color: $accent;
+        }
+    } 
+}
+
+.btn-form {
+    margin: 2rem 0;
+    background: $accent;
+    color: $dark;
+    width: 100%;
+    padding: 1rem;
+    border-radius: 3rem;
+    border: none;
+    box-shadow: 0 .5rem 0 rgba($dark, .04);
+}

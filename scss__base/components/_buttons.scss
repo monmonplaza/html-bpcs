@@ -1,0 +1,18 @@
+@use "../abstract/" as *;
+
+.btn {
+    padding: .8rem 2.5rem;
+    min-height: 3.8px;
+    background: $accent;
+    color: $dark;
+    font-size: 1.2rem;
+    width: max-content;
+    display: inline-block;
+    border-radius: .5rem;
+    color: $light;
+    transition: $transition;
+    &:hover {
+       background-color: hsl(from $accent h s 20%) 
+    }
+}
+

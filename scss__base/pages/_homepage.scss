@@ -1,0 +1,248 @@
+@use '../abstract/' as *;
+
+.hbanner {
+    position: relative;
+    &__item {
+        position: relative;
+            @include mediaQuery($laptop) {
+                min-height: 70dvh
+
+            }
+        &::after {
+            display: none;
+            @include mediaQuery($laptop) {
+                content: '';
+                width: 100%;
+                height: 40rem;
+                background-image: linear-gradient(to top, rgb(0 0 0 / .7), transparent);
+                bottom: 0;
+                left: 0;
+                display: block;
+                z-index: 20;
+                position: absolute;
+
+            }
+        }
+        img {
+            @include imageCover(100%, 300px);
+            @include mediaQuery($tablet) {
+                @include imageCover(100%, 500px);
+            }
+
+            @include mediaQuery($laptop) {
+                top: 0;
+                left: 0;
+                position: absolute;
+                @include imageCover(100%, 100%);
+            }
+        }
+
+        &__content {
+            padding: 1rem;
+              @include mediaQuery($laptop) {
+                position: absolute;
+                @include minWidth(65rem);
+                top: 50%;
+                color: $light;
+                z-index: 30;
+              }
+
+               @include mediaQuery($desktop) {
+                left: $offset;
+                @include minWidth(70rem);
+               }
+        }
+    }
+
+    &__nav .btn__nav  {
+        position: absolute;
+        top: 30%;
+        z-index: 10;
+        @include mediaQuery($desktop) {
+            top: 45%;
+        }
+        &:last-child {
+            right: 0;
+        }
+    }
+
+    .tns-nav {
+        display: none;
+         @include mediaQuery($desktop) {
+            display: block;
+            position: absolute;
+            bottom: 3rem;
+            right: $offset;
+            z-index: 30;
+         }
+
+        button {
+            width: 3rem;
+            height: .5rem;
+            background:$light;
+            margin: 0 .5rem;
+            transition: .5s ease;
+            &:hover {
+                background: hsl(from $accent h s 90%);
+            }
+            &.tns-nav-active {
+                background: $accent;
+            }
+        }
+
+
+    }
+}
+
+
+.offerings {
+    &__nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        background: $blue;
+        padding: 1.5rem 1rem;
+        
+        @include mediaQuery($laptop) {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 60rem;
+            position: absolute;
+            width: 12rem;
+            transform: translateY(-6rem);
+            padding: 4rem 2rem;
+            z-index: 10;
+        }
+        button {
+          width: 100%;  
+          text-align: center;
+          img {
+            margin-inline: auto;
+            margin-bottom: 1rem;
+          }
+          span {
+            font-size: 1.2rem;
+            color: $light;
+          }
+        }
+    }
+
+    &__item {
+        padding: 2rem 0;
+        position: relative;
+        isolation: isolate;
+            @include mediaQuery($laptop) {
+                height: 52rem;
+                margin-top: 2rem;
+            }
+        & > img {
+            @include imageCover(100%, 400px);
+            @include mediaQuery($laptop) {
+                    position: absolute;
+                    top: 0;
+                    right: 0;
+                    z-index: -1;
+                    height: inherit;
+                }
+        }
+        .inner {
+            @include mediaQuery($laptop) {
+                position: absolute;
+                left: 15rem;
+                width: min(65rem, 100%);
+                bottom: 5rem;
+                
+
+            } 
+            img {
+            margin-bottom: 1rem;
+                
+            }   
+            p {
+                margin-bottom: 1.6rem;
+            }
+        }
+    }
+}
+
+
+.bulletin {
+        @include mediaQuery($laptop) {
+            padding: 12rem 0;
+        }
+    &__slideritem {
+        &__image {
+            overflow: hidden;
+            padding: .5rem;
+            border: 1px solid $blue;
+            margin-bottom: 2rem;
+            border-radius: 1rem;
+            img {
+                @include imageCover(100%, 400px);
+                border-radius: 1rem;
+            }
+        }
+
+        &__content {
+            p {
+                margin-bottom: 2rem;
+            }
+        }
+        
+    }
+}
+
+
+.hadmission {
+    background: $blue;
+    color: $light;
+    padding: 4rem 0;
+    margin-top: 4rem;
+    &__header {
+        margin-bottom: 2rem;
+        @include mediaQuery($laptop) {
+            width: min(59rem, 100%);
+            margin-bottom: 4rem;
+        }
+        span {
+            font-size: 1.4rem;
+        }
+    }
+
+    &__wrapper {
+        display: grid;
+        gap: 2rem;
+        @include mediaQuery($laptop) { 
+            grid-template-columns: 1.5fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+        img {
+            @include imageCover(100%, 300px);
+            border-radius: 1rem;
+             @include mediaQuery($laptop) { 
+                @include imageCover(100%, 450px);
+             }
+        }
+    }
+
+    &__content {
+       
+            padding: 2rem;
+            border: 1px solid $light;
+            border-radius: 1rem;
+   
+        ul {
+            list-style-type: disc!important;
+            list-style-position: inside;
+            margin-bottom: 2rem;
+        }
+    }
+
+    .note {
+          padding: 2rem;
+            border: 1px solid $light;
+            border-radius: 1rem;
+            margin-top: 2rem;
+    }
+}

@@ -1,0 +1,116 @@
+@use '../abstract/' as *;
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: none;
+    z-index: 9999999;
+    transition-behavior: allow-discrete;
+    transition-property: display;
+    transition-duration: .5s;
+    transition-timing-function: ease-in-out;
+}
+
+.modal.open {
+    display: block;
+}
+
+.modal.open .backdrop {
+    opacity: 1;
+    @starting-style {
+        opacity: 0;
+    }
+}
+
+.modal.open .modal__main {
+    opacity: 1;
+    top: 40%;
+    @starting-style {
+        opacity: 0;
+         top: 35%;
+    }
+}
+
+
+
+.backdrop {
+    width: 100%;
+    height: 100vh;
+    background: rgba($dark, 0.9);
+    transition: .5s ease;
+    opacity: 0;
+}
+
+.modal__main {
+    position: absolute;
+    left: 50%;
+    top: 35%;
+    transform: translate(-50%, -50%);
+    max-width: 110rem;
+    width: calc(100% - 1.6rem);
+    background: $light;   
+    padding: 4rem 1rem;
+    border-radius: 2rem;
+    transition: .5s ease;
+    opacity: 0;
+
+    .content__wrapper {
+        text-align: center;
+         width: min(70rem, 100%);
+         margin-inline: auto;
+        img {
+            display: block;
+            margin: 0 auto 2rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        button {
+            background-color: $dark;
+            color: $light;
+            cursor: pointer;
+            padding: 1.2rem 3.2rem;
+            border-radius: 2rem;
+            border: none;
+            margin: 2rem 0;
+            background-color: $dark;
+            transition: .5s ease;
+            font-family: $font-bold;
+            &:hover {
+                background-color: #304973; 
+            }
+        }
+    }
+
+    button.modal__close {
+        position: absolute;
+        top: 3rem;
+        right: 2rem;
+        border: none;
+        background: transparent;
+        @include mediaQuery($tablet) {
+            right: 3rem;
+        }
+        span {
+            background: $dark;
+            width: 2.5rem;
+            height: .2rem;
+            display: block;
+            margin-bottom: .5rem;
+        }
+
+        span:first-child {
+
+            transform:translate(5px, 3px) rotate(45deg);
+        }
+
+        span:last-child {
+
+            transform:translate(5px, -4px) rotate(-45deg);
+        }
+    }
+}

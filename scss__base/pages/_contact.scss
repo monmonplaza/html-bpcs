@@ -1,0 +1,76 @@
+@use '../abstract/' as *;
+
+.contact {
+    padding: 4rem 0;
+    background: $blue;
+    &__wrapper {
+        display: grid;
+        gap: 4rem;
+        position: relative;
+      @include mediaQuery($laptop) {
+        grid-template-columns: 1.5fr 1fr;
+        min-height: 40rem;
+      }
+    }
+
+    &__content {
+        align-self: center;
+    }
+
+    &__info {
+        display: flex;
+        gap: 2rem;
+        align-items: flex-start;
+        margin-bottom: 4rem;
+        color: $light;
+        width: min(35rem, 100%);
+        span {
+            width: 4rem;
+            height: 4rem;
+            display: grid;
+            place-content: center;
+            background: $light;
+            flex: 0 0 4rem;
+            border-radius: 50%;
+        }
+
+        h5 {
+            margin-bottom: 1rem;
+            line-height: 1;
+            letter-spacing: 1px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 1.8rem;
+        }
+    }
+
+    &__form {
+        @include mediaQuery($tablet) {
+            width: min(50rem, 100%);
+            margin-inline: auto;
+            
+        }
+        @include mediaQuery($laptop) {
+            position: absolute;
+            right: 0;
+            transform: translateY(-13rem);
+            background: $light;
+            padding: 2.5rem 2rem;
+            box-shadow: 2px 2px 2px rgba($dark, 0.2);
+            border-radius: 1rem;
+        }
+        p {
+            margin-bottom: 1rem;
+            color: $light;
+        @include mediaQuery($laptop) {
+                color: $dark;
+            }
+        }
+
+        .input__wrap {
+            label {
+                color: $dark;
+            }
+        }
+    }
+}

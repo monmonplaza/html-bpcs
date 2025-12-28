@@ -1,0 +1,60 @@
+@use '../abstract/' as *;
+
+.banner {
+    padding: 2rem 0;
+    position: relative;
+    isolation: isolate;
+             @include mediaQuery($tablet) {
+                min-height: 45rem;
+             }
+
+               @include mediaQuery($laptop) {
+                min-height: 60rem;
+               }
+    &__content {
+
+        p {
+            margin-bottom: 1.2rem;
+        }
+
+        span {
+            color: $blue;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+
+         @include mediaQuery($tablet) {
+            position: absolute;
+            top: 50%;
+            left: 1.5rem;
+            transform: translateY(-50%);
+            width:min(50rem, 100%)
+         }
+
+        @include mediaQuery($laptop) {
+              left: 1.5rem;
+             width:min(70rem, 100%)
+        }
+        @include mediaQuery($desktop) {
+                left: $offset;
+        }
+    }
+
+    img {
+        @include imageCover(100%, 45rem);
+        @include mediaQuery($tablet) {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+
+         @include mediaQuery($laptop) {
+            @include imageCover(100%, 60rem);
+         }
+    }
+}
+
+
